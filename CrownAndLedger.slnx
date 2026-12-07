@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="CrownAndLedger.Api/CrownAndLedger.Api.csproj" />
+  <Project Path="CrownAndLedger.Application/CrownAndLedger.Application.csproj" />
+  <Project Path="CrownAndLedger.Contracts/CrownAndLedger.Contracts.csproj" />
+  <Project Path="CrownAndLedger.Domain/CrownAndLedger.Domain.csproj" />
+  <Project Path="CrownAndLedger.Infrastructure/CrownAndLedger.Infrastructure.csproj" />
+  <Project Path="CrownAndLedger.Tests/CrownAndLedger.Tests.csproj" />
+  <Project Path="CrownAndLedger.Web/CrownAndLedger.Web.csproj" />
+</Solution>
